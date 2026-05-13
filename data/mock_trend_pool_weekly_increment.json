@@ -1,0 +1,5029 @@
+{
+  "meta": {
+    "name": "mock_trend_pool_weekly_increment",
+    "source": "用户上传的最近一周「话题增量榜」截图，OCR识别后清洗",
+    "period": "last_7_days",
+    "rankingBasis": "weekly_increment_hot_list",
+    "note": "已剔除明显OCR乱码；用于mock trend pool时建议作为候选池，不作为实时榜单事实。"
+  },
+  "categories": [
+    {
+      "key": "trend",
+      "label": "潮流",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "秋冬长靴",
+          "tag": "#秋冬长靴#",
+          "category": "潮流",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "cayla张遍琳",
+          "tag": "#cayla张遍琳#",
+          "category": "潮流",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "MrBeast",
+          "tag": "#MrBeast#",
+          "category": "潮流",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "我最爱的漫威角色",
+          "tag": "#我最爱的漫威角色#",
+          "category": "潮流",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "消防蓝朋友",
+          "tag": "#消防蓝朋友#",
+          "category": "潮流",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "女生必看小说",
+          "tag": "#女生必看小说#",
+          "category": "潮流",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "小红书生活灵感",
+          "tag": "#小红书生活灵感#",
+          "category": "潮流",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "胖平平面包鞋",
+          "tag": "#胖平平面包鞋#",
+          "category": "潮流",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "剃头",
+          "tag": "#剃头#",
+          "category": "潮流",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "阿家家家家家Lily",
+          "tag": "#阿家家家家家Lily#",
+          "category": "潮流",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "100件低塑的小事",
+          "tag": "#100件低塑的小事#",
+          "category": "潮流",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "体育生训练",
+          "tag": "#体育生训练#",
+          "category": "潮流",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "潮流POV",
+          "tag": "#潮流POV#",
+          "category": "潮流",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "大能",
+          "tag": "#大能#",
+          "category": "潮流",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "专业男士发型设计",
+          "tag": "#专业男士发型设计#",
+          "category": "潮流",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "吉利ICONI5克力",
+          "tag": "#吉利ICONI5克力#",
+          "category": "潮流",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "角品TUOPIN",
+          "tag": "#角品TUOPIN#",
+          "category": "潮流",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "露营",
+          "tag": "#露营#",
+          "category": "潮流",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "匠人精神追求品质",
+          "tag": "#匠人精神追求品质#",
+          "category": "潮流",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "一起去露营",
+          "tag": "#一起去露营#",
+          "category": "潮流",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "伪满皇宫博物院",
+          "tag": "#伪满皇宫博物院#",
+          "category": "潮流",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "chiikawa",
+          "tag": "#chiikawa#",
+          "category": "潮流",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "女生最爱",
+          "tag": "#女生最爱#",
+          "category": "潮流",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "爆款羽绒服",
+          "tag": "#爆款羽绒服#",
+          "category": "潮流",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "棉靴",
+          "tag": "#棉靴#",
+          "category": "潮流",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "空气炸锅美食",
+          "tag": "#空气炸锅美食#",
+          "category": "潮流",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "多元审美",
+          "tag": "#多元审美#",
+          "category": "潮流",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "成都纹身店推荐",
+          "tag": "#成都纹身店推荐#",
+          "category": "潮流",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "朱朱茜至",
+          "tag": "#朱朱茜至#",
+          "category": "潮流",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "Jaden妆容",
+          "tag": "#Jaden妆容#",
+          "category": "潮流",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "valahome",
+          "tag": "#valahome#",
+          "category": "潮流",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "samba穿搭",
+          "tag": "#samba穿搭#",
+          "category": "潮流",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "twice朴志效",
+          "tag": "#twice朴志效#",
+          "category": "潮流",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "iululemon网红",
+          "tag": "#iululemon网红#",
+          "category": "潮流",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "小个子秋季穿搭",
+          "tag": "#小个子秋季穿搭#",
+          "category": "潮流",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "povit",
+          "tag": "#povit#",
+          "category": "潮流",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "samba德训",
+          "tag": "#samba德训#",
+          "category": "潮流",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "男士正装穿搭",
+          "tag": "#男士正装穿搭#",
+          "category": "潮流",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "短剧夜行地图",
+          "tag": "#短剧夜行地图#",
+          "category": "潮流",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "Lululemon模特",
+          "tag": "#Lululemon模特#",
+          "category": "潮流",
+          "score": 61
+        },
+        {
+          "rank": 41,
+          "topic": "井柏然穿搭",
+          "tag": "#井柏然穿搭#",
+          "category": "潮流",
+          "score": 60
+        },
+        {
+          "rank": 42,
+          "topic": "防晒衣",
+          "tag": "#防晒衣#",
+          "category": "潮流",
+          "score": 59
+        },
+        {
+          "rank": 43,
+          "topic": "布加迪chiron",
+          "tag": "#布加迪chiron#",
+          "category": "潮流",
+          "score": 58
+        },
+        {
+          "rank": 44,
+          "topic": "营校生日常",
+          "tag": "#营校生日常#",
+          "category": "潮流",
+          "score": 57
+        },
+        {
+          "rank": 45,
+          "topic": "blazer",
+          "tag": "#blazer#",
+          "category": "潮流",
+          "score": 56
+        },
+        {
+          "rank": 46,
+          "topic": "武汉烟花秀",
+          "tag": "#武汉烟花秀#",
+          "category": "潮流",
+          "score": 55
+        },
+        {
+          "rank": 47,
+          "topic": "盲盒开箱",
+          "tag": "#盲盒开箱#",
+          "category": "潮流",
+          "score": 54
+        },
+        {
+          "rank": 48,
+          "topic": "年轻人血脉觉醒",
+          "tag": "#年轻人血脉觉醒#",
+          "category": "潮流",
+          "score": 53
+        }
+      ]
+    },
+    {
+      "key": "pets",
+      "label": "宠物",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "龙年快乐",
+          "tag": "#龙年快乐#",
+          "category": "宠物",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "我家宠物室友的日常",
+          "tag": "#我家宠物室友的日常#",
+          "category": "宠物",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "潘宏园区",
+          "tag": "#潘宏园区#",
+          "category": "宠物",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "动物园园长",
+          "tag": "#动物园园长#",
+          "category": "宠物",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "极度舒适解压",
+          "tag": "#极度舒适解压#",
+          "category": "宠物",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "方便面还可以这么吃",
+          "tag": "#方便面还可以这么吃#",
+          "category": "宠物",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "倒车",
+          "tag": "#倒车#",
+          "category": "宠物",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "牛宝宝",
+          "tag": "#牛宝宝#",
+          "category": "宠物",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "田志希",
+          "tag": "#田志希#",
+          "category": "宠物",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "孙子",
+          "tag": "#孙子#",
+          "category": "宠物",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "宠物春日放风计划",
+          "tag": "#宠物春日放风计划#",
+          "category": "宠物",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "无情的干饭机器",
+          "tag": "#无情的干饭机器#",
+          "category": "宠物",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "不敢相信",
+          "tag": "#不敢相信#",
+          "category": "宠物",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "套圈圈",
+          "tag": "#套圈圈#",
+          "category": "宠物",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "7了不起的精讲团",
+          "tag": "#7了不起的精讲团#",
+          "category": "宠物",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "日本男生",
+          "tag": "#日本男生#",
+          "category": "宠物",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "太子妃升职记",
+          "tag": "#太子妃升职记#",
+          "category": "宠物",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "齐刀",
+          "tag": "#齐刀#",
+          "category": "宠物",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "人金毛",
+          "tag": "#人金毛#",
+          "category": "宠物",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "成精了",
+          "tag": "#成精了#",
+          "category": "宠物",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "希宝",
+          "tag": "#希宝#",
+          "category": "宠物",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "记录毛孩子的成长和日常",
+          "tag": "#记录毛孩子的成长和日常#",
+          "category": "宠物",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "猫哑的迷惑行为",
+          "tag": "#猫哑的迷惑行为#",
+          "category": "宠物",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "狗狗日常",
+          "tag": "#狗狗日常#",
+          "category": "宠物",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "狗狗搞笑",
+          "tag": "#狗狗搞笑#",
+          "category": "宠物",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "流浪猫",
+          "tag": "#流浪猫#",
+          "category": "宠物",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "气死了",
+          "tag": "#气死了#",
+          "category": "宠物",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "拍拿放挑战",
+          "tag": "#拍拿放挑战#",
+          "category": "宠物",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "教师妈妈",
+          "tag": "#教师妈妈#",
+          "category": "宠物",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "拥有一只恶霸犬是种什么体验",
+          "tag": "#拥有一只恶霸犬是种什么体验#",
+          "category": "宠物",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "真不是故意的",
+          "tag": "#真不是故意的#",
+          "category": "宠物",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "小红书民间小赛",
+          "tag": "#小红书民间小赛#",
+          "category": "宠物",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "心仪女孩常驻身边",
+          "tag": "#心仪女孩常驻身边#",
+          "category": "宠物",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "真情",
+          "tag": "#真情#",
+          "category": "宠物",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "养猫经验分享",
+          "tag": "#养猫经验分享#",
+          "category": "宠物",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "小红书民间宠物小赛",
+          "tag": "#小红书民间宠物小赛#",
+          "category": "宠物",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "shea",
+          "tag": "#shea#",
+          "category": "宠物",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "独居太严啦",
+          "tag": "#独居太严啦#",
+          "category": "宠物",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "间王",
+          "tag": "#间王#",
+          "category": "宠物",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "第五人格佛系",
+          "tag": "#第五人格佛系#",
+          "category": "宠物",
+          "score": 61
+        }
+      ]
+    },
+    {
+      "key": "food",
+      "label": "美食",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "抽象",
+          "tag": "#抽象#",
+          "category": "美食",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "不被定义单元",
+          "tag": "#不被定义单元#",
+          "category": "美食",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "密小蜜家的蜜",
+          "tag": "#密小蜜家的蜜#",
+          "category": "美食",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "美食",
+          "tag": "#美食#",
+          "category": "美食",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "我的城市换上新年皮肤了",
+          "tag": "#我的城市换上新年皮肤了#",
+          "category": "美食",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "VLOG百科全书",
+          "tag": "#VLOG百科全书#",
+          "category": "美食",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "五一出行问活人",
+          "tag": "#五一出行问活人#",
+          "category": "美食",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "我爱吃夜宵",
+          "tag": "#我爱吃夜宵#",
+          "category": "美食",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "周末去哪儿",
+          "tag": "#周末去哪儿#",
+          "category": "美食",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "长沙生活夜市",
+          "tag": "#长沙生活夜市#",
+          "category": "美食",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "五一假期",
+          "tag": "#五一假期#",
+          "category": "美食",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "大爷永远是大爷",
+          "tag": "#大爷永远是大爷#",
+          "category": "美食",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "交换春天",
+          "tag": "#交换春天#",
+          "category": "美食",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "美食教程",
+          "tag": "#美食教程#",
+          "category": "美食",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "夏天的第一支雪糕",
+          "tag": "#夏天的第一支雪糕#",
+          "category": "美食",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "家常菜",
+          "tag": "#家常菜#",
+          "category": "美食",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "甜品治愈一切",
+          "tag": "#甜品治愈一切#",
+          "category": "美食",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "庄被婷",
+          "tag": "#庄被婷#",
+          "category": "美食",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "致敬白衣天使",
+          "tag": "#致敬白衣天使#",
+          "category": "美食",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "美食研学主理人",
+          "tag": "#美食研学主理人#",
+          "category": "美食",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "三明治早餐机",
+          "tag": "#三明治早餐机#",
+          "category": "美食",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "蚂蝗",
+          "tag": "#蚂蝗#",
+          "category": "美食",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "挑战",
+          "tag": "#挑战#",
+          "category": "美食",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "美食分享",
+          "tag": "#美食分享#",
+          "category": "美食",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "美食vlog",
+          "tag": "#美食vlog#",
+          "category": "美食",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "我的跨年游记",
+          "tag": "#我的跨年游记#",
+          "category": "美食",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "香港",
+          "tag": "#香港#",
+          "category": "美食",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "北京",
+          "tag": "#北京#",
+          "category": "美食",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "致敬老兵",
+          "tag": "#致敬老兵#",
+          "category": "美食",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "一切都会越来越好的",
+          "tag": "#一切都会越来越好的#",
+          "category": "美食",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "做菜我是认真的",
+          "tag": "#做菜我是认真的#",
+          "category": "美食",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "快乐瞬间",
+          "tag": "#快乐瞬间#",
+          "category": "美食",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "我的神仙顾客",
+          "tag": "#我的神仙顾客#",
+          "category": "美食",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "妈呀太香了",
+          "tag": "#妈呀太香了#",
+          "category": "美食",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "秦脐博",
+          "tag": "#秦脐博#",
+          "category": "美食",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "免费听歌",
+          "tag": "#免费听歌#",
+          "category": "美食",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "小红书爆款美食",
+          "tag": "#小红书爆款美食#",
+          "category": "美食",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "一点点点单攻略",
+          "tag": "#一点点点单攻略#",
+          "category": "美食",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "美食日常",
+          "tag": "#美食日常#",
+          "category": "美食",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "给老公做饭",
+          "tag": "#给老公做饭#",
+          "category": "美食",
+          "score": 61
+        },
+        {
+          "rank": 41,
+          "topic": "甜品小学生",
+          "tag": "#甜品小学生#",
+          "category": "美食",
+          "score": 60
+        },
+        {
+          "rank": 42,
+          "topic": "贴秋膘",
+          "tag": "#贴秋膘#",
+          "category": "美食",
+          "score": 59
+        },
+        {
+          "rank": 43,
+          "topic": "惠州龙门",
+          "tag": "#惠州龙门#",
+          "category": "美食",
+          "score": 58
+        },
+        {
+          "rank": 44,
+          "topic": "早餐",
+          "tag": "#早餐#",
+          "category": "美食",
+          "score": 57
+        },
+        {
+          "rank": 45,
+          "topic": "重庆",
+          "tag": "#重庆#",
+          "category": "美食",
+          "score": 56
+        },
+        {
+          "rank": 46,
+          "topic": "今天晚餐长这样",
+          "tag": "#今天晚餐长这样#",
+          "category": "美食",
+          "score": 55
+        },
+        {
+          "rank": 47,
+          "topic": "易次元帝梦之后宫天下",
+          "tag": "#易次元帝梦之后宫天下#",
+          "category": "美食",
+          "score": 54
+        },
+        {
+          "rank": 48,
+          "topic": "谁敢想谁敢想",
+          "tag": "#谁敢想谁敢想#",
+          "category": "美食",
+          "score": 53
+        },
+        {
+          "rank": 49,
+          "topic": "Kiri甜心小酪",
+          "tag": "#Kiri甜心小酪#",
+          "category": "美食",
+          "score": 52
+        },
+        {
+          "rank": 50,
+          "topic": "广东甜品",
+          "tag": "#广东甜品#",
+          "category": "美食",
+          "score": 51
+        },
+        {
+          "rank": 51,
+          "topic": "生活需要分享欲",
+          "tag": "#生活需要分享欲#",
+          "category": "美食",
+          "score": 50
+        },
+        {
+          "rank": 52,
+          "topic": "本地人安利的美食",
+          "tag": "#本地人安利的美食#",
+          "category": "美食",
+          "score": 49
+        },
+        {
+          "rank": 53,
+          "topic": "奶茶",
+          "tag": "#奶茶#",
+          "category": "美食",
+          "score": 48
+        },
+        {
+          "rank": 54,
+          "topic": "泰国游美食指南",
+          "tag": "#泰国游美食指南#",
+          "category": "美食",
+          "score": 47
+        },
+        {
+          "rank": 55,
+          "topic": "自制饭团",
+          "tag": "#自制饭团#",
+          "category": "美食",
+          "score": 46
+        },
+        {
+          "rank": 56,
+          "topic": "春季限定菜单",
+          "tag": "#春季限定菜单#",
+          "category": "美食",
+          "score": 45
+        }
+      ]
+    },
+    {
+      "key": "beauty",
+      "label": "美妆",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "七老板",
+          "tag": "#七老板#",
+          "category": "美妆",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "发给你对象",
+          "tag": "#发给你对象#",
+          "category": "美妆",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "当代女生译特的消费观",
+          "tag": "#当代女生译特的消费观#",
+          "category": "美妆",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "阿玛尼黑钥匙面霜",
+          "tag": "#阿玛尼黑钥匙面霜#",
+          "category": "美妆",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "变美",
+          "tag": "#变美#",
+          "category": "美妆",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "有氛围感美甲",
+          "tag": "#有氛围感美甲#",
+          "category": "美妆",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "石榴熟了",
+          "tag": "#石榴熟了#",
+          "category": "美妆",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "伟大的母爱",
+          "tag": "#伟大的母爱#",
+          "category": "美妆",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "彩妆铁皮集中营",
+          "tag": "#彩妆铁皮集中营#",
+          "category": "美妆",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "护肤测试",
+          "tag": "#护肤测试#",
+          "category": "美妆",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "学生党",
+          "tag": "#学生党#",
+          "category": "美妆",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "解说",
+          "tag": "#解说#",
+          "category": "美妆",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "女生洗澡",
+          "tag": "#女生洗澡#",
+          "category": "美妆",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "我该怎么办",
+          "tag": "#我该怎么办#",
+          "category": "美妆",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "蛇年第一条祝福笔记",
+          "tag": "#蛇年第一条祝福笔记#",
+          "category": "美妆",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "大学生正式学化妆",
+          "tag": "#大学生正式学化妆#",
+          "category": "美妆",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "妆容分享",
+          "tag": "#妆容分享#",
+          "category": "美妆",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "歌剧魅影遮瑕",
+          "tag": "#歌剧魅影遮瑕#",
+          "category": "美妆",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "腮红怎么打",
+          "tag": "#腮红怎么打#",
+          "category": "美妆",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "韩女的秘密",
+          "tag": "#韩女的秘密#",
+          "category": "美妆",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "护肤",
+          "tag": "#护肤#",
+          "category": "美妆",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "显白美甲",
+          "tag": "#显白美甲#",
+          "category": "美妆",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "视觉降温妆",
+          "tag": "#视觉降温妆#",
+          "category": "美妆",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "美籍华人",
+          "tag": "#美籍华人#",
+          "category": "美妆",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "软膜推荐",
+          "tag": "#软膜推荐#",
+          "category": "美妆",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "新手化妆教程",
+          "tag": "#新手化妆教程#",
+          "category": "美妆",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "重磅新品",
+          "tag": "#重磅新品#",
+          "category": "美妆",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "最日常的大地色有眼影盘",
+          "tag": "#最日常的大地色有眼影盘#",
+          "category": "美妆",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "ins美甲",
+          "tag": "#ins美甲#",
+          "category": "美妆",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "穿戴甲翻模泥",
+          "tag": "#穿戴甲翻模泥#",
+          "category": "美妆",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "肉鼻头",
+          "tag": "#肉鼻头#",
+          "category": "美妆",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "我请问呢",
+          "tag": "#我请问呢#",
+          "category": "美妆",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "看剧学穿搭",
+          "tag": "#看剧学穿搭#",
+          "category": "美妆",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "乐而雅抑菌卫生巾",
+          "tag": "#乐而雅抑菌卫生巾#",
+          "category": "美妆",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "谷雨光感水乳",
+          "tag": "#谷雨光感水乳#",
+          "category": "美妆",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "厦门小滋味",
+          "tag": "#厦门小滋味#",
+          "category": "美妆",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "爆闪甲油胶",
+          "tag": "#爆闪甲油胶#",
+          "category": "美妆",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "毛戈平奢华鱼子米面膜",
+          "tag": "#毛戈平奢华鱼子米面膜#",
+          "category": "美妆",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "明天的WOMEN",
+          "tag": "#明天的WOMEN#",
+          "category": "美妆",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "烧烤配酒",
+          "tag": "#烧烤配酒#",
+          "category": "美妆",
+          "score": 61
+        },
+        {
+          "rank": 41,
+          "topic": "温柔美甲",
+          "tag": "#温柔美甲#",
+          "category": "美妆",
+          "score": 60
+        },
+        {
+          "rank": 42,
+          "topic": "年度美甲总结",
+          "tag": "#年度美甲总结#",
+          "category": "美妆",
+          "score": 59
+        },
+        {
+          "rank": 43,
+          "topic": "妆容教程",
+          "tag": "#妆容教程#",
+          "category": "美妆",
+          "score": 58
+        },
+        {
+          "rank": 44,
+          "topic": "富江仿妆",
+          "tag": "#富江仿妆#",
+          "category": "美妆",
+          "score": 57
+        },
+        {
+          "rank": 45,
+          "topic": "杭州国漫",
+          "tag": "#杭州国漫#",
+          "category": "美妆",
+          "score": 56
+        },
+        {
+          "rank": 46,
+          "topic": "面部修容",
+          "tag": "#面部修容#",
+          "category": "美妆",
+          "score": 55
+        },
+        {
+          "rank": 47,
+          "topic": "美甲教程",
+          "tag": "#美甲教程#",
+          "category": "美妆",
+          "score": 54
+        },
+        {
+          "rank": 48,
+          "topic": "气质美甲",
+          "tag": "#气质美甲#",
+          "category": "美妆",
+          "score": 53
+        },
+        {
+          "rank": 49,
+          "topic": "colorme",
+          "tag": "#colorme#",
+          "category": "美妆",
+          "score": 52
+        }
+      ]
+    },
+    {
+      "key": "parenting",
+      "label": "母婴",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "中国专利配方",
+          "tag": "#中国专利配方#",
+          "category": "母婴",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "与小友相处的100种方式",
+          "tag": "#与小友相处的100种方式#",
+          "category": "母婴",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "不懂就问有问必答",
+          "tag": "#不懂就问有问必答#",
+          "category": "母婴",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "中秋去哪儿玩",
+          "tag": "#中秋去哪儿玩#",
+          "category": "母婴",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "怀孕",
+          "tag": "#怀孕#",
+          "category": "母婴",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "祖孙日常",
+          "tag": "#祖孙日常#",
+          "category": "母婴",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "我在小红书租房改造",
+          "tag": "#我在小红书租房改造#",
+          "category": "母婴",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "孕期",
+          "tag": "#孕期#",
+          "category": "母婴",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "李佳琪直播间",
+          "tag": "#李佳琪直播间#",
+          "category": "母婴",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "我和了明星的合照",
+          "tag": "#我和了明星的合照#",
+          "category": "母婴",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "整嚼日常",
+          "tag": "#整嚼日常#",
+          "category": "母婴",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "亲子互动",
+          "tag": "#亲子互动#",
+          "category": "母婴",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "怀孕日记",
+          "tag": "#怀孕日记#",
+          "category": "母婴",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "区区当家艾登",
+          "tag": "#区区当家艾登#",
+          "category": "母婴",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "搞笑家庭",
+          "tag": "#搞笑家庭#",
+          "category": "母婴",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "产前",
+          "tag": "#产前#",
+          "category": "母婴",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "身高体重",
+          "tag": "#身高体重#",
+          "category": "母婴",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "又便宜又好",
+          "tag": "#又便宜又好#",
+          "category": "母婴",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "准爸妈必看",
+          "tag": "#准爸妈必看#",
+          "category": "母婴",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "母婴好物",
+          "tag": "#母婴好物#",
+          "category": "母婴",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "传好孕",
+          "tag": "#传好孕#",
+          "category": "母婴",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "刻在基因里的",
+          "tag": "#刻在基因里的#",
+          "category": "母婴",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "二胎要不要",
+          "tag": "#二胎要不要#",
+          "category": "母婴",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "不笑算我输",
+          "tag": "#不笑算我输#",
+          "category": "母婴",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "天猫奢品",
+          "tag": "#天猫奢品#",
+          "category": "母婴",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "卫生习惯",
+          "tag": "#卫生习惯#",
+          "category": "母婴",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "恋爱脑终结者",
+          "tag": "#恋爱脑终结者#",
+          "category": "母婴",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "慢人部落",
+          "tag": "#慢人部落#",
+          "category": "母婴",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "育儿经验分享",
+          "tag": "#育儿经验分享#",
+          "category": "母婴",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "骗你生女儿",
+          "tag": "#骗你生女儿#",
+          "category": "母婴",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "100元挑战",
+          "tag": "#100元挑战#",
+          "category": "母婴",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "口腔溃疡快速恢复",
+          "tag": "#口腔溃疡快速恢复#",
+          "category": "母婴",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "中国少年",
+          "tag": "#中国少年#",
+          "category": "母婴",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "海尔京东超级品牌日",
+          "tag": "#海尔京东超级品牌日#",
+          "category": "母婴",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "幼儿园",
+          "tag": "#幼儿园#",
+          "category": "母婴",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "净水器哪个牌子好",
+          "tag": "#净水器哪个牌子好#",
+          "category": "母婴",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "隐藏攻略",
+          "tag": "#隐藏攻略#",
+          "category": "母婴",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "胎心监测仪",
+          "tag": "#胎心监测仪#",
+          "category": "母婴",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "我的vlog日常",
+          "tag": "#我的vlog日常#",
+          "category": "母婴",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "老公陪产",
+          "tag": "#老公陪产#",
+          "category": "母婴",
+          "score": 61
+        },
+        {
+          "rank": 41,
+          "topic": "只有经历过的人才懂吧",
+          "tag": "#只有经历过的人才懂吧#",
+          "category": "母婴",
+          "score": 60
+        },
+        {
+          "rank": 42,
+          "topic": "马力全开的宝宝",
+          "tag": "#马力全开的宝宝#",
+          "category": "母婴",
+          "score": 59
+        },
+        {
+          "rank": 43,
+          "topic": "锦鲁起名",
+          "tag": "#锦鲁起名#",
+          "category": "母婴",
+          "score": 58
+        },
+        {
+          "rank": 44,
+          "topic": "真香坐资",
+          "tag": "#真香坐资#",
+          "category": "母婴",
+          "score": 57
+        },
+        {
+          "rank": 45,
+          "topic": "四个月宝宝",
+          "tag": "#四个月宝宝#",
+          "category": "母婴",
+          "score": 56
+        },
+        {
+          "rank": 46,
+          "topic": "亲子教育",
+          "tag": "#亲子教育#",
+          "category": "母婴",
+          "score": 55
+        },
+        {
+          "rank": 47,
+          "topic": "高铃妈妈",
+          "tag": "#高铃妈妈#",
+          "category": "母婴",
+          "score": 54
+        },
+        {
+          "rank": 48,
+          "topic": "超自然小剧场",
+          "tag": "#超自然小剧场#",
+          "category": "母婴",
+          "score": 53
+        },
+        {
+          "rank": 49,
+          "topic": "8月预产期",
+          "tag": "#8月预产期#",
+          "category": "母婴",
+          "score": 52
+        },
+        {
+          "rank": 50,
+          "topic": "李夏朗",
+          "tag": "#李夏朗#",
+          "category": "母婴",
+          "score": 51
+        },
+        {
+          "rank": 51,
+          "topic": "致敬毛主席",
+          "tag": "#致敬毛主席#",
+          "category": "母婴",
+          "score": 50
+        },
+        {
+          "rank": 52,
+          "topic": "一周辅食备餐",
+          "tag": "#一周辅食备餐#",
+          "category": "母婴",
+          "score": 49
+        },
+        {
+          "rank": 53,
+          "topic": "生孩子",
+          "tag": "#生孩子#",
+          "category": "母婴",
+          "score": 48
+        },
+        {
+          "rank": 54,
+          "topic": "想创业但是听劝",
+          "tag": "#想创业但是听劝#",
+          "category": "母婴",
+          "score": 47
+        }
+      ]
+    },
+    {
+      "key": "all",
+      "label": "全部",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "RED新生代创作大赛",
+          "tag": "#RED新生代创作大赛#",
+          "category": "全部",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "搞笑",
+          "tag": "#搞笑#",
+          "category": "全部",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "戏精宝宝的瞬间",
+          "tag": "#戏精宝宝的瞬间#",
+          "category": "全部",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "抽象",
+          "tag": "#抽象#",
+          "category": "全部",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "学校高中生",
+          "tag": "#学校高中生#",
+          "category": "全部",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "李了明德",
+          "tag": "#李了明德#",
+          "category": "全部",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "超酷星期五",
+          "tag": "#超酷星期五#",
+          "category": "全部",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "乡村漫游",
+          "tag": "#乡村漫游#",
+          "category": "全部",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "蛋仔派对2周年狂欢",
+          "tag": "#蛋仔派对2周年狂欢#",
+          "category": "全部",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "万万没想到",
+          "tag": "#万万没想到#",
+          "category": "全部",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "恩爱",
+          "tag": "#恩爱#",
+          "category": "全部",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "小红书影视解说",
+          "tag": "#小红书影视解说#",
+          "category": "全部",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "王者荣耀",
+          "tag": "#王者荣耀#",
+          "category": "全部",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "蛋仔派对",
+          "tag": "#蛋仔派对#",
+          "category": "全部",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "我的2022",
+          "tag": "#我的2022#",
+          "category": "全部",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "戏精主人与宠物",
+          "tag": "#戏精主人与宠物#",
+          "category": "全部",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "巴黎疯马秀",
+          "tag": "#巴黎疯马秀#",
+          "category": "全部",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "晚学毕业",
+          "tag": "#晚学毕业#",
+          "category": "全部",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "不被定义单元",
+          "tag": "#不被定义单元#",
+          "category": "全部",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "龙年快乐",
+          "tag": "#龙年快乐#",
+          "category": "全部",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "第五人格",
+          "tag": "#第五人格#",
+          "category": "全部",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "超干净的清洁面膜",
+          "tag": "#超干净的清洁面膜#",
+          "category": "全部",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "美食",
+          "tag": "#美食#",
+          "category": "全部",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "蛋仔派对百亿补贴",
+          "tag": "#蛋仔派对百亿补贴#",
+          "category": "全部",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "开学我的精神状态",
+          "tag": "#开学我的精神状态#",
+          "category": "全部",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "超好看的动画电影",
+          "tag": "#超好看的动画电影#",
+          "category": "全部",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "海党幕七",
+          "tag": "#海党幕七#",
+          "category": "全部",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "五一",
+          "tag": "#五一#",
+          "category": "全部",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "第五人格抽象的夏天",
+          "tag": "#第五人格抽象的夏天#",
+          "category": "全部",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "我的城市换上新年皮肤了",
+          "tag": "#我的城市换上新年皮肤了#",
+          "category": "全部",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "拼夕夕宝藏店铺",
+          "tag": "#拼夕夕宝藏店铺#",
+          "category": "全部",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "钟醇高",
+          "tag": "#钟醇高#",
+          "category": "全部",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "浪漫生活的记录者",
+          "tag": "#浪漫生活的记录者#",
+          "category": "全部",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "VLOG百科全书",
+          "tag": "#VLOG百科全书#",
+          "category": "全部",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "一人分饰多角",
+          "tag": "#一人分饰多角#",
+          "category": "全部",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "好剧推荐",
+          "tag": "#好剧推荐#",
+          "category": "全部",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "情但",
+          "tag": "#情但#",
+          "category": "全部",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "天猫以旧换新",
+          "tag": "#天猫以旧换新#",
+          "category": "全部",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "李大头",
+          "tag": "#李大头#",
+          "category": "全部",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "短电影",
+          "tag": "#短电影#",
+          "category": "全部",
+          "score": 61
+        },
+        {
+          "rank": 41,
+          "topic": "我染上了拼豆",
+          "tag": "#我染上了拼豆#",
+          "category": "全部",
+          "score": 60
+        },
+        {
+          "rank": 42,
+          "topic": "多余和毛毛姐",
+          "tag": "#多余和毛毛姐#",
+          "category": "全部",
+          "score": 59
+        },
+        {
+          "rank": 43,
+          "topic": "新笑场",
+          "tag": "#新笑场#",
+          "category": "全部",
+          "score": 58
+        },
+        {
+          "rank": 44,
+          "topic": "七日世界生存日记",
+          "tag": "#七日世界生存日记#",
+          "category": "全部",
+          "score": 57
+        },
+        {
+          "rank": 45,
+          "topic": "乐远cp",
+          "tag": "#乐远cp#",
+          "category": "全部",
+          "score": 56
+        },
+        {
+          "rank": 46,
+          "topic": "五一出行问活人",
+          "tag": "#五一出行问活人#",
+          "category": "全部",
+          "score": 55
+        },
+        {
+          "rank": 47,
+          "topic": "偷偷藏不住段嘉许桑稚",
+          "tag": "#偷偷藏不住段嘉许桑稚#",
+          "category": "全部",
+          "score": 54
+        },
+        {
+          "rank": 48,
+          "topic": "鬼灭之刃",
+          "tag": "#鬼灭之刃#",
+          "category": "全部",
+          "score": 53
+        },
+        {
+          "rank": 49,
+          "topic": "娱乐",
+          "tag": "#娱乐#",
+          "category": "全部",
+          "score": 52
+        },
+        {
+          "rank": 50,
+          "topic": "电影解说",
+          "tag": "#电影解说#",
+          "category": "全部",
+          "score": 51
+        },
+        {
+          "rank": 51,
+          "topic": "洛克王国世界",
+          "tag": "#洛克王国世界#",
+          "category": "全部",
+          "score": 50
+        },
+        {
+          "rank": 52,
+          "topic": "我爱吃夜宵",
+          "tag": "#我爱吃夜宵#",
+          "category": "全部",
+          "score": 49
+        },
+        {
+          "rank": 53,
+          "topic": "保命小技巧",
+          "tag": "#保命小技巧#",
+          "category": "全部",
+          "score": 48
+        },
+        {
+          "rank": 54,
+          "topic": "日常",
+          "tag": "#日常#",
+          "category": "全部",
+          "score": 47
+        }
+      ]
+    },
+    {
+      "key": "photography",
+      "label": "摄影",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "罗那那",
+          "tag": "#罗那那#",
+          "category": "摄影",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "搞笑亲子",
+          "tag": "#搞笑亲子#",
+          "category": "摄影",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "摄影",
+          "tag": "#摄影#",
+          "category": "摄影",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "李若彤健身",
+          "tag": "#李若彤健身#",
+          "category": "摄影",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "滤镜合集",
+          "tag": "#滤镜合集#",
+          "category": "摄影",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "p图小技巧",
+          "tag": "#p图小技巧#",
+          "category": "摄影",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "拍照技巧",
+          "tag": "#拍照技巧#",
+          "category": "摄影",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "清远发光滤镜",
+          "tag": "#清远发光滤镜#",
+          "category": "摄影",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "一分钟拍照灵感",
+          "tag": "#一分钟拍照灵感#",
+          "category": "摄影",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "我的高三记忆",
+          "tag": "#我的高三记忆#",
+          "category": "摄影",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "车窗拍照",
+          "tag": "#车窗拍照#",
+          "category": "摄影",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "p图教程",
+          "tag": "#p图教程#",
+          "category": "摄影",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "艾跃进",
+          "tag": "#艾跃进#",
+          "category": "摄影",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "拍照教程",
+          "tag": "#拍照教程#",
+          "category": "摄影",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "春天当然要拍花",
+          "tag": "#春天当然要拍花#",
+          "category": "摄影",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "霸总氛围感",
+          "tag": "#霸总氛围感#",
+          "category": "摄影",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "审美",
+          "tag": "#审美#",
+          "category": "摄影",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "ps基础",
+          "tag": "#ps基础#",
+          "category": "摄影",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "街头剧场",
+          "tag": "#街头剧场#",
+          "category": "摄影",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "24法考",
+          "tag": "#24法考#",
+          "category": "摄影",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "第三种爱情",
+          "tag": "#第三种爱情#",
+          "category": "摄影",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "PixVerse",
+          "tag": "#PixVerse#",
+          "category": "摄影",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "游乐王子",
+          "tag": "#游乐王子#",
+          "category": "摄影",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "友谊是心动的魔法",
+          "tag": "#友谊是心动的魔法#",
+          "category": "摄影",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "跟着博主学拍照",
+          "tag": "#跟着博主学拍照#",
+          "category": "摄影",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "网感修图",
+          "tag": "#网感修图#",
+          "category": "摄影",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "宅家拍",
+          "tag": "#宅家拍#",
+          "category": "摄影",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "短剧白夜花园",
+          "tag": "#短剧白夜花园#",
+          "category": "摄影",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "和警察故事",
+          "tag": "#和警察故事#",
+          "category": "摄影",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "花铀",
+          "tag": "#花铀#",
+          "category": "摄影",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "有没有人管",
+          "tag": "#有没有人管#",
+          "category": "摄影",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "害羞内向",
+          "tag": "#害羞内向#",
+          "category": "摄影",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "小红书影像激励计划",
+          "tag": "#小红书影像激励计划#",
+          "category": "摄影",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "率素",
+          "tag": "#率素#",
+          "category": "摄影",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "钓鱼大师",
+          "tag": "#钓鱼大师#",
+          "category": "摄影",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "反面教材",
+          "tag": "#反面教材#",
+          "category": "摄影",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "大屁股",
+          "tag": "#大屁股#",
+          "category": "摄影",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "为了拍照有多拼",
+          "tag": "#为了拍照有多拼#",
+          "category": "摄影",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "户外打野",
+          "tag": "#户外打野#",
+          "category": "摄影",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "我的野蛮女友",
+          "tag": "#我的野蛮女友#",
+          "category": "摄影",
+          "score": 61
+        },
+        {
+          "rank": 41,
+          "topic": "整点儿摄影节奏",
+          "tag": "#整点儿摄影节奏#",
+          "category": "摄影",
+          "score": 60
+        },
+        {
+          "rank": 42,
+          "topic": "折又屏100种妙用",
+          "tag": "#折又屏100种妙用#",
+          "category": "摄影",
+          "score": 59
+        },
+        {
+          "rank": 43,
+          "topic": "街拍",
+          "tag": "#街拍#",
+          "category": "摄影",
+          "score": 58
+        },
+        {
+          "rank": 44,
+          "topic": "拍摄姿势",
+          "tag": "#拍摄姿势#",
+          "category": "摄影",
+          "score": 57
+        },
+        {
+          "rank": 45,
+          "topic": "微信bug",
+          "tag": "#微信bug#",
+          "category": "摄影",
+          "score": 56
+        },
+        {
+          "rank": 46,
+          "topic": "电影感",
+          "tag": "#电影感#",
+          "category": "摄影",
+          "score": 55
+        },
+        {
+          "rank": 47,
+          "topic": "i本婚流程",
+          "tag": "#i本婚流程#",
+          "category": "摄影",
+          "score": 54
+        },
+        {
+          "rank": 48,
+          "topic": "大学生化妆",
+          "tag": "#大学生化妆#",
+          "category": "摄影",
+          "score": 53
+        },
+        {
+          "rank": 49,
+          "topic": "哈迷聚众地",
+          "tag": "#哈迷聚众地#",
+          "category": "摄影",
+          "score": 52
+        },
+        {
+          "rank": 50,
+          "topic": "皇后娘娘",
+          "tag": "#皇后娘娘#",
+          "category": "摄影",
+          "score": 51
+        },
+        {
+          "rank": 51,
+          "topic": "登记",
+          "tag": "#登记#",
+          "category": "摄影",
+          "score": 50
+        },
+        {
+          "rank": 52,
+          "topic": "生命力",
+          "tag": "#生命力#",
+          "category": "摄影",
+          "score": 49
+        },
+        {
+          "rank": 53,
+          "topic": "粤语挑战",
+          "tag": "#粤语挑战#",
+          "category": "摄影",
+          "score": 48
+        },
+        {
+          "rank": 54,
+          "topic": "古风美人图鉴",
+          "tag": "#古风美人图鉴#",
+          "category": "摄影",
+          "score": 47
+        },
+        {
+          "rank": 55,
+          "topic": "合诗雨",
+          "tag": "#合诗雨#",
+          "category": "摄影",
+          "score": 46
+        },
+        {
+          "rank": 56,
+          "topic": "孔雪儿邓遍",
+          "tag": "#孔雪儿邓遍#",
+          "category": "摄影",
+          "score": 45
+        }
+      ]
+    },
+    {
+      "key": "life_log",
+      "label": "生活记录",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "RED新生代创作大赛",
+          "tag": "#RED新生代创作大赛#",
+          "category": "生活记录",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "乡村漫游",
+          "tag": "#乡村漫游#",
+          "category": "生活记录",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "万万没想到",
+          "tag": "#万万没想到#",
+          "category": "生活记录",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "晚学毕业",
+          "tag": "#晚学毕业#",
+          "category": "生活记录",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "日常",
+          "tag": "#日常#",
+          "category": "生活记录",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "占便宜",
+          "tag": "#占便宜#",
+          "category": "生活记录",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "每天都有值得记录的瞬间",
+          "tag": "#每天都有值得记录的瞬间#",
+          "category": "生活记录",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "记录真实生活",
+          "tag": "#记录真实生活#",
+          "category": "生活记录",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "群名",
+          "tag": "#群名##",
+          "category": "生活记录",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "生活试验",
+          "tag": "#生活试验#",
+          "category": "生活记录",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "女性",
+          "tag": "#女性#",
+          "category": "生活记录",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "汪小姐",
+          "tag": "#汪小姐#",
+          "category": "生活记录",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "万能的小红书",
+          "tag": "#万能的小红书#",
+          "category": "生活记录",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "vlog日常",
+          "tag": "#vlog日常#",
+          "category": "生活记录",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "正能量",
+          "tag": "#正能量#",
+          "category": "生活记录",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "离庶",
+          "tag": "#离庶#",
+          "category": "生活记录",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "生活",
+          "tag": "#生活#",
+          "category": "生活记录",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "贴脸开大",
+          "tag": "#贴脸开大##",
+          "category": "生活记录",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "健身情但",
+          "tag": "#健身情但#",
+          "category": "生活记录",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "人生的意义",
+          "tag": "#人生的意义#",
+          "category": "生活记录",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "阿里巴巴云客服",
+          "tag": "#阿里巴巴云客服#",
+          "category": "生活记录",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "谁能忍住不笑",
+          "tag": "#谁能忍住不笑#",
+          "category": "生活记录",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "农村生活",
+          "tag": "#农村生活#",
+          "category": "生活记录",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "夏日咖啡男友",
+          "tag": "#夏日咖啡男友#",
+          "category": "生活记录",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "走近科学",
+          "tag": "#走近科学#",
+          "category": "生活记录",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "人生无限club",
+          "tag": "#人生无限club#",
+          "category": "生活记录",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "簿人物",
+          "tag": "#簿人物#",
+          "category": "生活记录",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "00后保姆",
+          "tag": "#00后保姆#",
+          "category": "生活记录",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "秋天的第一支viog",
+          "tag": "#秋天的第一支viog#",
+          "category": "生活记录",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "真让我大开眼界了",
+          "tag": "#真让我大开眼界了#",
+          "category": "生活记录",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "我的生活碎片",
+          "tag": "#我的生活碎片#",
+          "category": "生活记录",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "破防了家人们",
+          "tag": "#破防了家人们#",
+          "category": "生活记录",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "行驶在路上",
+          "tag": "#行驶在路上#",
+          "category": "生活记录",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "vlog我的一天",
+          "tag": "#vlog我的一天#",
+          "category": "生活记录",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "小红书好事发生",
+          "tag": "#小红书好事发生#",
+          "category": "生活记录",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "童趣的家",
+          "tag": "#童趣的家#",
+          "category": "生活记录",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "让大家见笑了",
+          "tag": "#让大家见笑了#",
+          "category": "生活记录",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "流水账式vlog",
+          "tag": "#流水账式vlog#",
+          "category": "生活记录",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "人生就是一场体验",
+          "tag": "#人生就是一场体验#",
+          "category": "生活记录",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "抽象行为艺术",
+          "tag": "#抽象行为艺术#",
+          "category": "生活记录",
+          "score": 61
+        },
+        {
+          "rank": 41,
+          "topic": "奔赴我的精彩世界",
+          "tag": "#奔赴我的精彩世界#",
+          "category": "生活记录",
+          "score": 60
+        },
+        {
+          "rank": 42,
+          "topic": "阿里最强最新0wen",
+          "tag": "#阿里最强最新0wen#",
+          "category": "生活记录",
+          "score": 59
+        },
+        {
+          "rank": 43,
+          "topic": "一件衣服多种穿搭",
+          "tag": "#一件衣服多种穿搭#",
+          "category": "生活记录",
+          "score": 58
+        },
+        {
+          "rank": 44,
+          "topic": "玩笑",
+          "tag": "#玩笑#",
+          "category": "生活记录",
+          "score": 57
+        },
+        {
+          "rank": 45,
+          "topic": "外国人在中国",
+          "tag": "#外国人在中国#",
+          "category": "生活记录",
+          "score": 56
+        },
+        {
+          "rank": 46,
+          "topic": "朱锁锁",
+          "tag": "#朱锁锁#",
+          "category": "生活记录",
+          "score": 55
+        },
+        {
+          "rank": 47,
+          "topic": "日常分享",
+          "tag": "#日常分享#",
+          "category": "生活记录",
+          "score": 54
+        },
+        {
+          "rank": 48,
+          "topic": "青春",
+          "tag": "#青春#",
+          "category": "生活记录",
+          "score": 53
+        },
+        {
+          "rank": 49,
+          "topic": "亢奋2",
+          "tag": "#亢奋2#",
+          "category": "生活记录",
+          "score": 52
+        },
+        {
+          "rank": 50,
+          "topic": "有趣的外国人",
+          "tag": "#有趣的外国人#",
+          "category": "生活记录",
+          "score": 51
+        },
+        {
+          "rank": 51,
+          "topic": "我的乡村生活",
+          "tag": "#我的乡村生活#",
+          "category": "生活记录",
+          "score": 50
+        },
+        {
+          "rank": 52,
+          "topic": "欢乐谷npc有多好看",
+          "tag": "#欢乐谷npc有多好看#",
+          "category": "生活记录",
+          "score": 49
+        },
+        {
+          "rank": 53,
+          "topic": "中美文化差异",
+          "tag": "#中美文化差异#",
+          "category": "生活记录",
+          "score": 48
+        },
+        {
+          "rank": 54,
+          "topic": "香港明星足球队",
+          "tag": "#香港明星足球队#",
+          "category": "生活记录",
+          "score": 47
+        }
+      ]
+    },
+    {
+      "key": "fashion",
+      "label": "时尚",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "好视频扶持计划",
+          "tag": "#好视频扶持计划#",
+          "category": "时尚",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "浪漫生活的记录者",
+          "tag": "#浪漫生活的记录者#",
+          "category": "时尚",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "东方三缘色",
+          "tag": "#东方三缘色#",
+          "category": "时尚",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "有氛围感",
+          "tag": "#有氛围感#",
+          "category": "时尚",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "fyp",
+          "tag": "#fyp#",
+          "category": "时尚",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "ootd",
+          "tag": "#ootd#",
+          "category": "时尚",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "生活美学",
+          "tag": "#生活美学#",
+          "category": "时尚",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "记录吧就现在",
+          "tag": "#记录吧就现在#",
+          "category": "时尚",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "来拍照了",
+          "tag": "#来拍照了#",
+          "category": "时尚",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "韩系穿搭",
+          "tag": "#韩系穿搭#",
+          "category": "时尚",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "拍照姿势",
+          "tag": "#拍照姿势#",
+          "category": "时尚",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "安福路一枝花",
+          "tag": "#安福路一枝花#",
+          "category": "时尚",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "蛋白植入护理毛发矫正",
+          "tag": "#蛋白植入护理毛发矫正#",
+          "category": "时尚",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "夏季穿搭",
+          "tag": "#夏季穿搭#",
+          "category": "时尚",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "小个子穿搭",
+          "tag": "#小个子穿搭#",
+          "category": "时尚",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "穿搭",
+          "tag": "#穿搭#",
+          "category": "时尚",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "ootd每日穿搭",
+          "tag": "#ootd每日穿搭#",
+          "category": "时尚",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "青姐",
+          "tag": "#青姐#",
+          "category": "时尚",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "笔记灵感",
+          "tag": "#笔记灵感#",
+          "category": "时尚",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "显瘦穿搭",
+          "tag": "#显瘦穿搭#",
+          "category": "时尚",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "日常文案",
+          "tag": "#日常文案#",
+          "category": "时尚",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "howto过春天",
+          "tag": "#howto过春天#",
+          "category": "时尚",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "每日穿搭",
+          "tag": "#每日穿搭#",
+          "category": "时尚",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "春夏穿搭",
+          "tag": "#春夏穿搭#",
+          "category": "时尚",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "拍照",
+          "tag": "#拍照#",
+          "category": "时尚",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "一人一个信息差",
+          "tag": "#一人一个信息差#",
+          "category": "时尚",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "日常穿搭",
+          "tag": "#日常穿搭#",
+          "category": "时尚",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "蔡育人传媒集团",
+          "tag": "#蔡育人传媒集团#",
+          "category": "时尚",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "发型教程",
+          "tag": "#发型教程#",
+          "category": "时尚",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "黄金",
+          "tag": "#黄金#",
+          "category": "时尚",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "雨神萧敬腾",
+          "tag": "#雨神萧敬腾#",
+          "category": "时尚",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "宝藏新品",
+          "tag": "#宝藏新品#",
+          "category": "时尚",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "派克羽绒服",
+          "tag": "#派克羽绒服#",
+          "category": "时尚",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "诈骗改造",
+          "tag": "#诈骗改造#",
+          "category": "时尚",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "舞青衣收腹裤",
+          "tag": "#舞青衣收腹裤#",
+          "category": "时尚",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "义乌黄金加工",
+          "tag": "#义乌黄金加工#",
+          "category": "时尚",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "高铁解间指南",
+          "tag": "#高铁解间指南#",
+          "category": "时尚",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "colorwalk",
+          "tag": "#colorwalk#",
+          "category": "时尚",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "高颅顶马尾",
+          "tag": "#高颅顶马尾#",
+          "category": "时尚",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "礼物",
+          "tag": "#礼物#",
+          "category": "时尚",
+          "score": 61
+        },
+        {
+          "rank": 41,
+          "topic": "叶青",
+          "tag": "#叶青#",
+          "category": "时尚",
+          "score": 60
+        },
+        {
+          "rank": 42,
+          "topic": "手残党也能学会的发型",
+          "tag": "#手残党也能学会的发型#",
+          "category": "时尚",
+          "score": 59
+        },
+        {
+          "rank": 43,
+          "topic": "分享",
+          "tag": "#分享#",
+          "category": "时尚",
+          "score": 58
+        },
+        {
+          "rank": 44,
+          "topic": "爱容家",
+          "tag": "#爱容家#",
+          "category": "时尚",
+          "score": 57
+        },
+        {
+          "rank": 45,
+          "topic": "普通且自信",
+          "tag": "#普通且自信#",
+          "category": "时尚",
+          "score": 56
+        },
+        {
+          "rank": 46,
+          "topic": "Balletcore",
+          "tag": "#Balletcore#",
+          "category": "时尚",
+          "score": 55
+        },
+        {
+          "rank": 47,
+          "topic": "斩男又斩女",
+          "tag": "#斩男又斩女#",
+          "category": "时尚",
+          "score": 54
+        },
+        {
+          "rank": 48,
+          "topic": "购物分享",
+          "tag": "#购物分享#",
+          "category": "时尚",
+          "score": 53
+        },
+        {
+          "rank": 49,
+          "topic": "假期出游发型",
+          "tag": "#假期出游发型#",
+          "category": "时尚",
+          "score": 52
+        },
+        {
+          "rank": 50,
+          "topic": "早春穿搭",
+          "tag": "#早春穿搭#",
+          "category": "时尚",
+          "score": 51
+        },
+        {
+          "rank": 51,
+          "topic": "女大学生",
+          "tag": "#女大学生#",
+          "category": "时尚",
+          "score": 50
+        },
+        {
+          "rank": 52,
+          "topic": "单依纯穿搭",
+          "tag": "#单依纯穿搭#",
+          "category": "时尚",
+          "score": 49
+        },
+        {
+          "rank": 53,
+          "topic": "五一出游穿搭",
+          "tag": "#五一出游穿搭#",
+          "category": "时尚",
+          "score": 48
+        },
+        {
+          "rank": 54,
+          "topic": "小学英语老师的日常",
+          "tag": "#小学英语老师的日常#",
+          "category": "时尚",
+          "score": 47
+        }
+      ]
+    },
+    {
+      "key": "hobbies",
+      "label": "兴趣爱好",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "蛋仔派对百亿补贴",
+          "tag": "#蛋仔派对百亿补贴#",
+          "category": "兴趣爱好",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "拼夕夕宝藏店铺",
+          "tag": "#拼夕夕宝藏店铺#",
+          "category": "兴趣爱好",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "我染上了拼豆",
+          "tag": "#我染上了拼豆#",
+          "category": "兴趣爱好",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "解压",
+          "tag": "#解压#",
+          "category": "兴趣爱好",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "拼豆图纸",
+          "tag": "#拼豆图纸#",
+          "category": "兴趣爱好",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "oc",
+          "tag": "#oc#",
+          "category": "兴趣爱好",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "手工",
+          "tag": "#手工#",
+          "category": "兴趣爱好",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "小马宝莉趣影包",
+          "tag": "#小马宝莉趣影包#",
+          "category": "兴趣爱好",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "画画",
+          "tag": "#画画#",
+          "category": "兴趣爱好",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "大人也要玩玩具",
+          "tag": "#大人也要玩玩具#",
+          "category": "兴趣爱好",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "再见十八班",
+          "tag": "#再见十八班#",
+          "category": "兴趣爱好",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "asmr",
+          "tag": "#asmr#",
+          "category": "兴趣爱好",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "泰国人姥",
+          "tag": "#泰国人姥#",
+          "category": "兴趣爱好",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "益智动画片",
+          "tag": "#益智动画片#",
+          "category": "兴趣爱好",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "要拼就拼融合豆",
+          "tag": "#要拼就拼融合豆#",
+          "category": "兴趣爱好",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "吃东西讲故事",
+          "tag": "#吃东西讲故事#",
+          "category": "兴趣爱好",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "极客创造",
+          "tag": "#极客创造#",
+          "category": "兴趣爱好",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "小红书拼豆大赛",
+          "tag": "#小红书拼豆大赛#",
+          "category": "兴趣爱好",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "儿童益智动画",
+          "tag": "#儿童益智动画#",
+          "category": "兴趣爱好",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "郑州邵氏珠宝黄金加工定制工厂",
+          "tag": "#郑州邵氏珠宝黄金加工定制工厂#",
+          "category": "兴趣爱好",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "简单小手工",
+          "tag": "#简单小手工#",
+          "category": "兴趣爱好",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "笔触治意音",
+          "tag": "#笔触治意音#",
+          "category": "兴趣爱好",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "muji麻布伐",
+          "tag": "#muji麻布伐#",
+          "category": "兴趣爱好",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "梅森尼斯马克笔",
+          "tag": "#梅森尼斯马克笔#",
+          "category": "兴趣爱好",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "豆豆本小机关",
+          "tag": "#豆豆本小机关#",
+          "category": "兴趣爱好",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "拼豆实用主义",
+          "tag": "#拼豆实用主义#",
+          "category": "兴趣爱好",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "教程",
+          "tag": "#教程#",
+          "category": "兴趣爱好",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "好用黑色中性笔",
+          "tag": "#好用黑色中性笔#",
+          "category": "兴趣爱好",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "成为昨日的明天",
+          "tag": "#成为昨日的明天#",
+          "category": "兴趣爱好",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "上学哪有不疯的",
+          "tag": "#上学哪有不疯的#",
+          "category": "兴趣爱好",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "拼了豆创意美学",
+          "tag": "#拼了豆创意美学#",
+          "category": "兴趣爱好",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "diy",
+          "tag": "#diy#",
+          "category": "兴趣爱好",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "医学奇迹",
+          "tag": "#医学奇迹#",
+          "category": "兴趣爱好",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "插画",
+          "tag": "#插画#",
+          "category": "兴趣爱好",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "来自星星的艺术家",
+          "tag": "#来自星星的艺术家#",
+          "category": "兴趣爱好",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "自制冰激凌",
+          "tag": "#自制冰激凌#",
+          "category": "兴趣爱好",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "折耳妹妹",
+          "tag": "#折耳妹妹#",
+          "category": "兴趣爱好",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "平价好用钢笔",
+          "tag": "#平价好用钢笔#",
+          "category": "兴趣爱好",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "秋冬穿搭趋势",
+          "tag": "#秋冬穿搭趋势#",
+          "category": "兴趣爱好",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "哈小浪儿童简笔画",
+          "tag": "#哈小浪儿童简笔画#",
+          "category": "兴趣爱好",
+          "score": 61
+        },
+        {
+          "rank": 41,
+          "topic": "堆inlee暴打柠柑",
+          "tag": "#堆inlee暴打柠柑#",
+          "category": "兴趣爱好",
+          "score": 60
+        },
+        {
+          "rank": 42,
+          "topic": "DIY照片墙",
+          "tag": "#DIY照片墙#",
+          "category": "兴趣爱好",
+          "score": 59
+        },
+        {
+          "rank": 43,
+          "topic": "虚淮",
+          "tag": "#虚淮#",
+          "category": "兴趣爱好",
+          "score": 58
+        },
+        {
+          "rank": 44,
+          "topic": "绘画过程",
+          "tag": "#绘画过程#",
+          "category": "兴趣爱好",
+          "score": 57
+        },
+        {
+          "rank": 45,
+          "topic": "手帐",
+          "tag": "#手帐#",
+          "category": "兴趣爱好",
+          "score": 56
+        },
+        {
+          "rank": 46,
+          "topic": "方块",
+          "tag": "#方块#",
+          "category": "兴趣爱好",
+          "score": 55
+        },
+        {
+          "rank": 47,
+          "topic": "灵魂画手",
+          "tag": "#灵魂画手#",
+          "category": "兴趣爱好",
+          "score": 54
+        },
+        {
+          "rank": 48,
+          "topic": "制冰合集",
+          "tag": "#制冰合集#",
+          "category": "兴趣爱好",
+          "score": 53
+        },
+        {
+          "rank": 49,
+          "topic": "国拟圈",
+          "tag": "#国拟圈#",
+          "category": "兴趣爱好",
+          "score": 52
+        },
+        {
+          "rank": 50,
+          "topic": "可动纸片人教程",
+          "tag": "#可动纸片人教程#",
+          "category": "兴趣爱好",
+          "score": 51
+        },
+        {
+          "rank": 51,
+          "topic": "儿童节手工",
+          "tag": "#儿童节手工#",
+          "category": "兴趣爱好",
+          "score": 50
+        },
+        {
+          "rank": 52,
+          "topic": "董志豪",
+          "tag": "#董志豪#",
+          "category": "兴趣爱好",
+          "score": 49
+        },
+        {
+          "rank": 53,
+          "topic": "画一个故事",
+          "tag": "#画一个故事#",
+          "category": "兴趣爱好",
+          "score": 48
+        },
+        {
+          "rank": 54,
+          "topic": "画画的日常",
+          "tag": "#画画的日常#",
+          "category": "兴趣爱好",
+          "score": 47
+        },
+        {
+          "rank": 55,
+          "topic": "棉花娃娃",
+          "tag": "#棉花娃娃#",
+          "category": "兴趣爱好",
+          "score": 46
+        },
+        {
+          "rank": 56,
+          "topic": "简笔画",
+          "tag": "#简笔画#",
+          "category": "兴趣爱好",
+          "score": 45
+        }
+      ]
+    },
+    {
+      "key": "film_tv",
+      "label": "影视",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "影视解说",
+          "tag": "#影视解说#",
+          "category": "影视",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "超好看的动画电影",
+          "tag": "#超好看的动画电影#",
+          "category": "影视",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "好剧推荐",
+          "tag": "#好剧推荐#",
+          "category": "影视",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "电影解说",
+          "tag": "#电影解说#",
+          "category": "影视",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "我的观影报告",
+          "tag": "#我的观影报告#",
+          "category": "影视",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "尔康",
+          "tag": "#尔康#",
+          "category": "影视",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "危险关系",
+          "tag": "#危险关系#",
+          "category": "影视",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "永夜星河穿书进行时",
+          "tag": "#永夜星河穿书进行时#",
+          "category": "影视",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "电视剧",
+          "tag": "#电视剧#",
+          "category": "影视",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "影视剪辑",
+          "tag": "#影视剪辑#",
+          "category": "影视",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "因为一个片段看了整部剧",
+          "tag": "#因为一个片段看了整部剧#",
+          "category": "影视",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "精彩片段",
+          "tag": "#精彩片段#",
+          "category": "影视",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "妻子的浪漫旅行6",
+          "tag": "#妻子的浪漫旅行6#",
+          "category": "影视",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "国产剧安利",
+          "tag": "#国产剧安利#",
+          "category": "影视",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "黄泻泻",
+          "tag": "#黄泻泻#",
+          "category": "影视",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "综艺推荐",
+          "tag": "#综艺推荐#",
+          "category": "影视",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "我的观影",
+          "tag": "#我的观影#",
+          "category": "影视",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "日常追剧",
+          "tag": "#日常追剧#",
+          "category": "影视",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "爆款剧种草片单",
+          "tag": "#爆款剧种草片单#",
+          "category": "影视",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "电视剧解说",
+          "tag": "#电视剧解说#",
+          "category": "影视",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "蜜语纪",
+          "tag": "#蜜语纪#",
+          "category": "影视",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "不一样的西游记",
+          "tag": "#不一样的西游记#",
+          "category": "影视",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "朱淮堂",
+          "tag": "#朱淮堂#",
+          "category": "影视",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "每秒都值得记录",
+          "tag": "#每秒都值得记录#",
+          "category": "影视",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "钟汉良",
+          "tag": "#钟汉良#",
+          "category": "影视",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "颜安直播",
+          "tag": "#颜安直播#",
+          "category": "影视",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "争议",
+          "tag": "#争议#",
+          "category": "影视",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "秦牛正威",
+          "tag": "#秦牛正威#",
+          "category": "影视",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "综艺名场面",
+          "tag": "#综艺名场面#",
+          "category": "影视",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "好看的电视剧推荐",
+          "tag": "#好看的电视剧推荐#",
+          "category": "影视",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "中国机长",
+          "tag": "#中国机长#",
+          "category": "影视",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "唐嫩",
+          "tag": "#唐嫩#",
+          "category": "影视",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "亚洲洲花",
+          "tag": "#亚洲洲花#",
+          "category": "影视",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "追剧",
+          "tag": "#追剧#",
+          "category": "影视",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "配音",
+          "tag": "#配音#",
+          "category": "影视",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "孟子义梅超风",
+          "tag": "#孟子义梅超风#",
+          "category": "影视",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "天天有喜",
+          "tag": "#天天有喜#",
+          "category": "影视",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "高分电影",
+          "tag": "#高分电影#",
+          "category": "影视",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "经典老剧",
+          "tag": "#经典老剧#",
+          "category": "影视",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "许密语",
+          "tag": "#许密语#",
+          "category": "影视",
+          "score": 61
+        },
+        {
+          "rank": 41,
+          "topic": "李凯亏",
+          "tag": "#李凯亏#",
+          "category": "影视",
+          "score": 60
+        },
+        {
+          "rank": 42,
+          "topic": "悬疑烧脑",
+          "tag": "#悬疑烧脑#",
+          "category": "影视",
+          "score": 59
+        },
+        {
+          "rank": 43,
+          "topic": "张宝儿",
+          "tag": "#张宝儿#",
+          "category": "影视",
+          "score": 58
+        },
+        {
+          "rank": 44,
+          "topic": "任世豪",
+          "tag": "#任世豪#",
+          "category": "影视",
+          "score": 57
+        },
+        {
+          "rank": 45,
+          "topic": "限流了",
+          "tag": "#限流了#",
+          "category": "影视",
+          "score": 56
+        },
+        {
+          "rank": 46,
+          "topic": "叹人间惊鸿醉含情一笑的美",
+          "tag": "#叹人间惊鸿醉含情一笑的美#",
+          "category": "影视",
+          "score": 55
+        },
+        {
+          "rank": 47,
+          "topic": "经典电影推荐",
+          "tag": "#经典电影推荐#",
+          "category": "影视",
+          "score": 54
+        },
+        {
+          "rank": 48,
+          "topic": "这部电影也太好看了",
+          "tag": "#这部电影也太好看了#",
+          "category": "影视",
+          "score": 53
+        }
+      ]
+    },
+    {
+      "key": "entertainment",
+      "label": "娱乐",
+      "trends": [
+        {
+          "rank": 1,
+          "topic": "乘风2026",
+          "tag": "#乘风2026#",
+          "category": "娱乐",
+          "score": 100
+        },
+        {
+          "rank": 2,
+          "topic": "娱乐",
+          "tag": "#娱乐#",
+          "category": "娱乐",
+          "score": 99
+        },
+        {
+          "rank": 3,
+          "topic": "明星不止AB面",
+          "tag": "#明星不止AB面#",
+          "category": "娱乐",
+          "score": 98
+        },
+        {
+          "rank": 4,
+          "topic": "我们的客栈",
+          "tag": "#我们的客栈#",
+          "category": "娱乐",
+          "score": 97
+        },
+        {
+          "rank": 5,
+          "topic": "2025IVL夏季赛",
+          "tag": "#2025IVL夏季赛#",
+          "category": "娱乐",
+          "score": 96
+        },
+        {
+          "rank": 6,
+          "topic": "国民初恋裴秀智",
+          "tag": "#国民初恋裴秀智#",
+          "category": "娱乐",
+          "score": 95
+        },
+        {
+          "rank": 7,
+          "topic": "可爱",
+          "tag": "#可爱#",
+          "category": "娱乐",
+          "score": 94
+        },
+        {
+          "rank": 8,
+          "topic": "浪姐",
+          "tag": "#浪姐#",
+          "category": "娱乐",
+          "score": 93
+        },
+        {
+          "rank": 9,
+          "topic": "演唱会",
+          "tag": "#演唱会#",
+          "category": "娱乐",
+          "score": 92
+        },
+        {
+          "rank": 10,
+          "topic": "求助",
+          "tag": "#求助#",
+          "category": "娱乐",
+          "score": 91
+        },
+        {
+          "rank": 11,
+          "topic": "张国伟",
+          "tag": "#张国伟#",
+          "category": "娱乐",
+          "score": 90
+        },
+        {
+          "rank": 12,
+          "topic": "张豆豆",
+          "tag": "#张豆豆#",
+          "category": "娱乐",
+          "score": 89
+        },
+        {
+          "rank": 13,
+          "topic": "何超欣",
+          "tag": "#何超欣#",
+          "category": "娱乐",
+          "score": 88
+        },
+        {
+          "rank": 14,
+          "topic": "捕娱计划",
+          "tag": "#捕娱计划#",
+          "category": "娱乐",
+          "score": 87
+        },
+        {
+          "rank": 15,
+          "topic": "爆笑综艺",
+          "tag": "#爆笑综艺#",
+          "category": "娱乐",
+          "score": 86
+        },
+        {
+          "rank": 16,
+          "topic": "明星",
+          "tag": "#明星#",
+          "category": "娱乐",
+          "score": 85
+        },
+        {
+          "rank": 17,
+          "topic": "背着善宰跑边佑锡",
+          "tag": "#背着善宰跑边佑锡#",
+          "category": "娱乐",
+          "score": 84
+        },
+        {
+          "rank": 18,
+          "topic": "唐艺昕",
+          "tag": "#唐艺昕#",
+          "category": "娱乐",
+          "score": 83
+        },
+        {
+          "rank": 19,
+          "topic": "娱乐评论大赏",
+          "tag": "#娱乐评论大赏#",
+          "category": "娱乐",
+          "score": 82
+        },
+        {
+          "rank": 20,
+          "topic": "王灌",
+          "tag": "#王灌#",
+          "category": "娱乐",
+          "score": 81
+        },
+        {
+          "rank": 21,
+          "topic": "妻子的浪漫旅行",
+          "tag": "#妻子的浪漫旅行#",
+          "category": "娱乐",
+          "score": 80
+        },
+        {
+          "rank": 22,
+          "topic": "奔跑吧",
+          "tag": "#奔跑吧#",
+          "category": "娱乐",
+          "score": 79
+        },
+        {
+          "rank": 23,
+          "topic": "李小冉",
+          "tag": "#李小冉#",
+          "category": "娱乐",
+          "score": 78
+        },
+        {
+          "rank": 24,
+          "topic": "娱乐园",
+          "tag": "#娱乐园#",
+          "category": "娱乐",
+          "score": 77
+        },
+        {
+          "rank": 25,
+          "topic": "正在追的综艺",
+          "tag": "#正在追的综艺#",
+          "category": "娱乐",
+          "score": 76
+        },
+        {
+          "rank": 26,
+          "topic": "张凌赫",
+          "tag": "#张凌赫#",
+          "category": "娱乐",
+          "score": 75
+        },
+        {
+          "rank": 27,
+          "topic": "舞中",
+          "tag": "#舞中#",
+          "category": "娱乐",
+          "score": 74
+        },
+        {
+          "rank": 28,
+          "topic": "了明星资讯",
+          "tag": "#了明星资讯#",
+          "category": "娱乐",
+          "score": 73
+        },
+        {
+          "rank": 29,
+          "topic": "21世纪大君夫人",
+          "tag": "#21世纪大君夫人#",
+          "category": "娱乐",
+          "score": 72
+        },
+        {
+          "rank": 30,
+          "topic": "棣区油炸",
+          "tag": "#棣区油炸#",
+          "category": "娱乐",
+          "score": 71
+        },
+        {
+          "rank": 31,
+          "topic": "哈哈哈哈哈",
+          "tag": "#哈哈哈哈哈#",
+          "category": "娱乐",
+          "score": 70
+        },
+        {
+          "rank": 32,
+          "topic": "gapday音乐节",
+          "tag": "#gapday音乐节#",
+          "category": "娱乐",
+          "score": 69
+        },
+        {
+          "rank": 33,
+          "topic": "布莱克莱弗利",
+          "tag": "#布莱克莱弗利#",
+          "category": "娱乐",
+          "score": 68
+        },
+        {
+          "rank": 34,
+          "topic": "Kpop",
+          "tag": "#Kpop#",
+          "category": "娱乐",
+          "score": 67
+        },
+        {
+          "rank": 35,
+          "topic": "淡淡",
+          "tag": "#淡淡#",
+          "category": "娱乐",
+          "score": 66
+        },
+        {
+          "rank": 36,
+          "topic": "有趣的视频",
+          "tag": "#有趣的视频#",
+          "category": "娱乐",
+          "score": 65
+        },
+        {
+          "rank": 37,
+          "topic": "戴军",
+          "tag": "#戴军#",
+          "category": "娱乐",
+          "score": 64
+        },
+        {
+          "rank": 38,
+          "topic": "今夜喜友秀",
+          "tag": "#今夜喜友秀#",
+          "category": "娱乐",
+          "score": 63
+        },
+        {
+          "rank": 39,
+          "topic": "乔晶晶",
+          "tag": "#乔晶晶#",
+          "category": "娱乐",
+          "score": 62
+        },
+        {
+          "rank": 40,
+          "topic": "微胖才是极品",
+          "tag": "#微胖才是极品#",
+          "category": "娱乐",
+          "score": 61
+        },
+        {
+          "rank": 41,
+          "topic": "公孙鄞",
+          "tag": "#公孙鄞#",
+          "category": "娱乐",
+          "score": 60
+        },
+        {
+          "rank": 42,
+          "topic": "手势舞",
+          "tag": "#手势舞#",
+          "category": "娱乐",
+          "score": 59
+        },
+        {
+          "rank": 43,
+          "topic": "万国小姐",
+          "tag": "#万国小姐#",
+          "category": "娱乐",
+          "score": 58
+        },
+        {
+          "rank": 44,
+          "topic": "张昕宇梁红",
+          "tag": "#张昕宇梁红#",
+          "category": "娱乐",
+          "score": 57
+        },
+        {
+          "rank": 45,
+          "topic": "边佑锡",
+          "tag": "#边佑锡#",
+          "category": "娱乐",
+          "score": 56
+        },
+        {
+          "rank": 46,
+          "topic": "美女",
+          "tag": "#美女#",
+          "category": "娱乐",
+          "score": 55
+        }
+      ]
+    }
+  ],
+  "poolByCategory": {
+    "trend": [
+      "秋冬长靴",
+      "cayla张遍琳",
+      "MrBeast",
+      "我最爱的漫威角色",
+      "消防蓝朋友",
+      "女生必看小说",
+      "小红书生活灵感",
+      "胖平平面包鞋",
+      "剃头",
+      "阿家家家家家Lily",
+      "100件低塑的小事",
+      "体育生训练",
+      "潮流POV",
+      "大能",
+      "专业男士发型设计",
+      "吉利ICONI5克力",
+      "角品TUOPIN",
+      "露营",
+      "匠人精神追求品质",
+      "一起去露营",
+      "伪满皇宫博物院",
+      "chiikawa",
+      "女生最爱",
+      "爆款羽绒服",
+      "棉靴",
+      "空气炸锅美食",
+      "多元审美",
+      "成都纹身店推荐",
+      "朱朱茜至",
+      "Jaden妆容",
+      "valahome",
+      "samba穿搭",
+      "twice朴志效",
+      "iululemon网红",
+      "小个子秋季穿搭",
+      "povit",
+      "samba德训",
+      "男士正装穿搭",
+      "短剧夜行地图",
+      "Lululemon模特",
+      "井柏然穿搭",
+      "防晒衣",
+      "布加迪chiron",
+      "营校生日常",
+      "blazer",
+      "武汉烟花秀",
+      "盲盒开箱",
+      "年轻人血脉觉醒"
+    ],
+    "pets": [
+      "龙年快乐",
+      "我家宠物室友的日常",
+      "潘宏园区",
+      "动物园园长",
+      "极度舒适解压",
+      "方便面还可以这么吃",
+      "倒车",
+      "牛宝宝",
+      "田志希",
+      "孙子",
+      "宠物春日放风计划",
+      "无情的干饭机器",
+      "不敢相信",
+      "套圈圈",
+      "7了不起的精讲团",
+      "日本男生",
+      "太子妃升职记",
+      "齐刀",
+      "人金毛",
+      "成精了",
+      "希宝",
+      "记录毛孩子的成长和日常",
+      "猫哑的迷惑行为",
+      "狗狗日常",
+      "狗狗搞笑",
+      "流浪猫",
+      "气死了",
+      "拍拿放挑战",
+      "教师妈妈",
+      "拥有一只恶霸犬是种什么体验",
+      "真不是故意的",
+      "小红书民间小赛",
+      "心仪女孩常驻身边",
+      "真情",
+      "养猫经验分享",
+      "小红书民间宠物小赛",
+      "shea",
+      "独居太严啦",
+      "间王",
+      "第五人格佛系"
+    ],
+    "food": [
+      "抽象",
+      "不被定义单元",
+      "密小蜜家的蜜",
+      "美食",
+      "我的城市换上新年皮肤了",
+      "VLOG百科全书",
+      "五一出行问活人",
+      "我爱吃夜宵",
+      "周末去哪儿",
+      "长沙生活夜市",
+      "五一假期",
+      "大爷永远是大爷",
+      "交换春天",
+      "美食教程",
+      "夏天的第一支雪糕",
+      "家常菜",
+      "甜品治愈一切",
+      "庄被婷",
+      "致敬白衣天使",
+      "美食研学主理人",
+      "三明治早餐机",
+      "蚂蝗",
+      "挑战",
+      "美食分享",
+      "美食vlog",
+      "我的跨年游记",
+      "香港",
+      "北京",
+      "致敬老兵",
+      "一切都会越来越好的",
+      "做菜我是认真的",
+      "快乐瞬间",
+      "我的神仙顾客",
+      "妈呀太香了",
+      "秦脐博",
+      "免费听歌",
+      "小红书爆款美食",
+      "一点点点单攻略",
+      "美食日常",
+      "给老公做饭",
+      "甜品小学生",
+      "贴秋膘",
+      "惠州龙门",
+      "早餐",
+      "重庆",
+      "今天晚餐长这样",
+      "易次元帝梦之后宫天下",
+      "谁敢想谁敢想",
+      "Kiri甜心小酪",
+      "广东甜品",
+      "生活需要分享欲",
+      "本地人安利的美食",
+      "奶茶",
+      "泰国游美食指南",
+      "自制饭团",
+      "春季限定菜单"
+    ],
+    "beauty": [
+      "七老板",
+      "发给你对象",
+      "当代女生译特的消费观",
+      "阿玛尼黑钥匙面霜",
+      "变美",
+      "有氛围感美甲",
+      "石榴熟了",
+      "伟大的母爱",
+      "彩妆铁皮集中营",
+      "护肤测试",
+      "学生党",
+      "解说",
+      "女生洗澡",
+      "我该怎么办",
+      "蛇年第一条祝福笔记",
+      "大学生正式学化妆",
+      "妆容分享",
+      "歌剧魅影遮瑕",
+      "腮红怎么打",
+      "韩女的秘密",
+      "护肤",
+      "显白美甲",
+      "视觉降温妆",
+      "美籍华人",
+      "软膜推荐",
+      "新手化妆教程",
+      "重磅新品",
+      "最日常的大地色有眼影盘",
+      "ins美甲",
+      "穿戴甲翻模泥",
+      "肉鼻头",
+      "我请问呢",
+      "看剧学穿搭",
+      "乐而雅抑菌卫生巾",
+      "谷雨光感水乳",
+      "厦门小滋味",
+      "爆闪甲油胶",
+      "毛戈平奢华鱼子米面膜",
+      "明天的WOMEN",
+      "烧烤配酒",
+      "温柔美甲",
+      "年度美甲总结",
+      "妆容教程",
+      "富江仿妆",
+      "杭州国漫",
+      "面部修容",
+      "美甲教程",
+      "气质美甲",
+      "colorme"
+    ],
+    "parenting": [
+      "中国专利配方",
+      "与小友相处的100种方式",
+      "不懂就问有问必答",
+      "中秋去哪儿玩",
+      "怀孕",
+      "祖孙日常",
+      "我在小红书租房改造",
+      "孕期",
+      "李佳琪直播间",
+      "我和了明星的合照",
+      "整嚼日常",
+      "亲子互动",
+      "怀孕日记",
+      "区区当家艾登",
+      "搞笑家庭",
+      "产前",
+      "身高体重",
+      "又便宜又好",
+      "准爸妈必看",
+      "母婴好物",
+      "传好孕",
+      "刻在基因里的",
+      "二胎要不要",
+      "不笑算我输",
+      "天猫奢品",
+      "卫生习惯",
+      "恋爱脑终结者",
+      "慢人部落",
+      "育儿经验分享",
+      "骗你生女儿",
+      "100元挑战",
+      "口腔溃疡快速恢复",
+      "中国少年",
+      "海尔京东超级品牌日",
+      "幼儿园",
+      "净水器哪个牌子好",
+      "隐藏攻略",
+      "胎心监测仪",
+      "我的vlog日常",
+      "老公陪产",
+      "只有经历过的人才懂吧",
+      "马力全开的宝宝",
+      "锦鲁起名",
+      "真香坐资",
+      "四个月宝宝",
+      "亲子教育",
+      "高铃妈妈",
+      "超自然小剧场",
+      "8月预产期",
+      "李夏朗",
+      "致敬毛主席",
+      "一周辅食备餐",
+      "生孩子",
+      "想创业但是听劝"
+    ],
+    "all": [
+      "RED新生代创作大赛",
+      "搞笑",
+      "戏精宝宝的瞬间",
+      "抽象",
+      "学校高中生",
+      "李了明德",
+      "超酷星期五",
+      "乡村漫游",
+      "蛋仔派对2周年狂欢",
+      "万万没想到",
+      "恩爱",
+      "小红书影视解说",
+      "王者荣耀",
+      "蛋仔派对",
+      "我的2022",
+      "戏精主人与宠物",
+      "巴黎疯马秀",
+      "晚学毕业",
+      "不被定义单元",
+      "龙年快乐",
+      "第五人格",
+      "超干净的清洁面膜",
+      "美食",
+      "蛋仔派对百亿补贴",
+      "开学我的精神状态",
+      "超好看的动画电影",
+      "海党幕七",
+      "五一",
+      "第五人格抽象的夏天",
+      "我的城市换上新年皮肤了",
+      "拼夕夕宝藏店铺",
+      "钟醇高",
+      "浪漫生活的记录者",
+      "VLOG百科全书",
+      "一人分饰多角",
+      "好剧推荐",
+      "情但",
+      "天猫以旧换新",
+      "李大头",
+      "短电影",
+      "我染上了拼豆",
+      "多余和毛毛姐",
+      "新笑场",
+      "七日世界生存日记",
+      "乐远cp",
+      "五一出行问活人",
+      "偷偷藏不住段嘉许桑稚",
+      "鬼灭之刃",
+      "娱乐",
+      "电影解说",
+      "洛克王国世界",
+      "我爱吃夜宵",
+      "保命小技巧",
+      "日常"
+    ],
+    "photography": [
+      "罗那那",
+      "搞笑亲子",
+      "摄影",
+      "李若彤健身",
+      "滤镜合集",
+      "p图小技巧",
+      "拍照技巧",
+      "清远发光滤镜",
+      "一分钟拍照灵感",
+      "我的高三记忆",
+      "车窗拍照",
+      "p图教程",
+      "艾跃进",
+      "拍照教程",
+      "春天当然要拍花",
+      "霸总氛围感",
+      "审美",
+      "ps基础",
+      "街头剧场",
+      "24法考",
+      "第三种爱情",
+      "PixVerse",
+      "游乐王子",
+      "友谊是心动的魔法",
+      "跟着博主学拍照",
+      "网感修图",
+      "宅家拍",
+      "短剧白夜花园",
+      "和警察故事",
+      "花铀",
+      "有没有人管",
+      "害羞内向",
+      "小红书影像激励计划",
+      "率素",
+      "钓鱼大师",
+      "反面教材",
+      "大屁股",
+      "为了拍照有多拼",
+      "户外打野",
+      "我的野蛮女友",
+      "整点儿摄影节奏",
+      "折又屏100种妙用",
+      "街拍",
+      "拍摄姿势",
+      "微信bug",
+      "电影感",
+      "i本婚流程",
+      "大学生化妆",
+      "哈迷聚众地",
+      "皇后娘娘",
+      "登记",
+      "生命力",
+      "粤语挑战",
+      "古风美人图鉴",
+      "合诗雨",
+      "孔雪儿邓遍"
+    ],
+    "life_log": [
+      "RED新生代创作大赛",
+      "乡村漫游",
+      "万万没想到",
+      "晚学毕业",
+      "日常",
+      "占便宜",
+      "每天都有值得记录的瞬间",
+      "记录真实生活",
+      "群名",
+      "生活试验",
+      "女性",
+      "汪小姐",
+      "万能的小红书",
+      "vlog日常",
+      "正能量",
+      "离庶",
+      "生活",
+      "贴脸开大",
+      "健身情但",
+      "人生的意义",
+      "阿里巴巴云客服",
+      "谁能忍住不笑",
+      "农村生活",
+      "夏日咖啡男友",
+      "走近科学",
+      "人生无限club",
+      "簿人物",
+      "00后保姆",
+      "秋天的第一支viog",
+      "真让我大开眼界了",
+      "我的生活碎片",
+      "破防了家人们",
+      "行驶在路上",
+      "vlog我的一天",
+      "小红书好事发生",
+      "童趣的家",
+      "让大家见笑了",
+      "流水账式vlog",
+      "人生就是一场体验",
+      "抽象行为艺术",
+      "奔赴我的精彩世界",
+      "阿里最强最新0wen",
+      "一件衣服多种穿搭",
+      "玩笑",
+      "外国人在中国",
+      "朱锁锁",
+      "日常分享",
+      "青春",
+      "亢奋2",
+      "有趣的外国人",
+      "我的乡村生活",
+      "欢乐谷npc有多好看",
+      "中美文化差异",
+      "香港明星足球队"
+    ],
+    "fashion": [
+      "好视频扶持计划",
+      "浪漫生活的记录者",
+      "东方三缘色",
+      "有氛围感",
+      "fyp",
+      "ootd",
+      "生活美学",
+      "记录吧就现在",
+      "来拍照了",
+      "韩系穿搭",
+      "拍照姿势",
+      "安福路一枝花",
+      "蛋白植入护理毛发矫正",
+      "夏季穿搭",
+      "小个子穿搭",
+      "穿搭",
+      "ootd每日穿搭",
+      "青姐",
+      "笔记灵感",
+      "显瘦穿搭",
+      "日常文案",
+      "howto过春天",
+      "每日穿搭",
+      "春夏穿搭",
+      "拍照",
+      "一人一个信息差",
+      "日常穿搭",
+      "蔡育人传媒集团",
+      "发型教程",
+      "黄金",
+      "雨神萧敬腾",
+      "宝藏新品",
+      "派克羽绒服",
+      "诈骗改造",
+      "舞青衣收腹裤",
+      "义乌黄金加工",
+      "高铁解间指南",
+      "colorwalk",
+      "高颅顶马尾",
+      "礼物",
+      "叶青",
+      "手残党也能学会的发型",
+      "分享",
+      "爱容家",
+      "普通且自信",
+      "Balletcore",
+      "斩男又斩女",
+      "购物分享",
+      "假期出游发型",
+      "早春穿搭",
+      "女大学生",
+      "单依纯穿搭",
+      "五一出游穿搭",
+      "小学英语老师的日常"
+    ],
+    "hobbies": [
+      "蛋仔派对百亿补贴",
+      "拼夕夕宝藏店铺",
+      "我染上了拼豆",
+      "解压",
+      "拼豆图纸",
+      "oc",
+      "手工",
+      "小马宝莉趣影包",
+      "画画",
+      "大人也要玩玩具",
+      "再见十八班",
+      "asmr",
+      "泰国人姥",
+      "益智动画片",
+      "要拼就拼融合豆",
+      "吃东西讲故事",
+      "极客创造",
+      "小红书拼豆大赛",
+      "儿童益智动画",
+      "郑州邵氏珠宝黄金加工定制工厂",
+      "简单小手工",
+      "笔触治意音",
+      "muji麻布伐",
+      "梅森尼斯马克笔",
+      "豆豆本小机关",
+      "拼豆实用主义",
+      "教程",
+      "好用黑色中性笔",
+      "成为昨日的明天",
+      "上学哪有不疯的",
+      "拼了豆创意美学",
+      "diy",
+      "医学奇迹",
+      "插画",
+      "来自星星的艺术家",
+      "自制冰激凌",
+      "折耳妹妹",
+      "平价好用钢笔",
+      "秋冬穿搭趋势",
+      "哈小浪儿童简笔画",
+      "堆inlee暴打柠柑",
+      "DIY照片墙",
+      "虚淮",
+      "绘画过程",
+      "手帐",
+      "方块",
+      "灵魂画手",
+      "制冰合集",
+      "国拟圈",
+      "可动纸片人教程",
+      "儿童节手工",
+      "董志豪",
+      "画一个故事",
+      "画画的日常",
+      "棉花娃娃",
+      "简笔画"
+    ],
+    "film_tv": [
+      "影视解说",
+      "超好看的动画电影",
+      "好剧推荐",
+      "电影解说",
+      "我的观影报告",
+      "尔康",
+      "危险关系",
+      "永夜星河穿书进行时",
+      "电视剧",
+      "影视剪辑",
+      "因为一个片段看了整部剧",
+      "精彩片段",
+      "妻子的浪漫旅行6",
+      "国产剧安利",
+      "黄泻泻",
+      "综艺推荐",
+      "我的观影",
+      "日常追剧",
+      "爆款剧种草片单",
+      "电视剧解说",
+      "蜜语纪",
+      "不一样的西游记",
+      "朱淮堂",
+      "每秒都值得记录",
+      "钟汉良",
+      "颜安直播",
+      "争议",
+      "秦牛正威",
+      "综艺名场面",
+      "好看的电视剧推荐",
+      "中国机长",
+      "唐嫩",
+      "亚洲洲花",
+      "追剧",
+      "配音",
+      "孟子义梅超风",
+      "天天有喜",
+      "高分电影",
+      "经典老剧",
+      "许密语",
+      "李凯亏",
+      "悬疑烧脑",
+      "张宝儿",
+      "任世豪",
+      "限流了",
+      "叹人间惊鸿醉含情一笑的美",
+      "经典电影推荐",
+      "这部电影也太好看了"
+    ],
+    "entertainment": [
+      "乘风2026",
+      "娱乐",
+      "明星不止AB面",
+      "我们的客栈",
+      "2025IVL夏季赛",
+      "国民初恋裴秀智",
+      "可爱",
+      "浪姐",
+      "演唱会",
+      "求助",
+      "张国伟",
+      "张豆豆",
+      "何超欣",
+      "捕娱计划",
+      "爆笑综艺",
+      "明星",
+      "背着善宰跑边佑锡",
+      "唐艺昕",
+      "娱乐评论大赏",
+      "王灌",
+      "妻子的浪漫旅行",
+      "奔跑吧",
+      "李小冉",
+      "娱乐园",
+      "正在追的综艺",
+      "张凌赫",
+      "舞中",
+      "了明星资讯",
+      "21世纪大君夫人",
+      "棣区油炸",
+      "哈哈哈哈哈",
+      "gapday音乐节",
+      "布莱克莱弗利",
+      "Kpop",
+      "淡淡",
+      "有趣的视频",
+      "戴军",
+      "今夜喜友秀",
+      "乔晶晶",
+      "微胖才是极品",
+      "公孙鄞",
+      "手势舞",
+      "万国小姐",
+      "张昕宇梁红",
+      "边佑锡",
+      "美女"
+    ]
+  }
+}

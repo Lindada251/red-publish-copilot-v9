@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f6f6f6;
+  --card: #ffffff;
+  --line: rgba(0,0,0,0.06);
+  --brand: #ff2442;
+}
+
+body {
+  background: var(--bg);
+  color: #1f1f1f;
+  font-family: "PingFang SC", "Inter", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.xhs-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+}
+
+.risk-high { background: linear-gradient(transparent 60%, #fecaca 60%); border-bottom: 1.5px dashed #ef4444; cursor: help; }
+.risk-mid  { background: linear-gradient(transparent 60%, #fde68a 60%); border-bottom: 1.5px dashed #f59e0b; cursor: help; }
+.risk-low  { background: linear-gradient(transparent 60%, #bbf7d0 60%); border-bottom: 1.5px dashed #10b981; cursor: help; }
+
+/* scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 999px; }
